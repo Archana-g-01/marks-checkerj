@@ -6,7 +6,7 @@ public class CheckMarks {
         System.out.print("Enter your marks: ");
         int marks = scanner.nextInt();
 
-        if (marks >= 50) {
+        if (marks >= 60) {
             System.out.println("You passed!");
         } else {
             System.out.println("You failed!");
